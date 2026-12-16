@@ -1,27 +1,21 @@
-## Welcome to Sahytrex Technologies 🚀
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahytrex/.github/main/profile/assets/st-terminal-dark.png">
+    <img src="https://raw.githubusercontent.com/Sahytrex/.github/main/profile/assets/st-terminal-light.png" width="128" alt="Sahytrex ST Terminal logo">
+  </picture>
+</p>
 
-Engineering Tomorrow Through Technology.
+<h1 align="center">Sahytrex Technologies</h1>
+<p align="center"><em>Engineering Tomorrow Through Technology.</em></p>
 
-We build innovative software, intelligent applications, and scalable digital solutions that empower businesses and individuals.
+We build web and mobile applications, SaaS products, and the APIs that connect them. Our engineering work also spans cloud infrastructure, DevOps, and machine learning.
 
-### 💡 What We Do
+## Open source at Sahytrex
 
-- 💻 Software Engineering & Development
-- 🌐 Web & Mobile Applications
-- 🤖 Artificial Intelligence & Machine Learning
-- ☁️ Cloud Computing & DevOps
-- 🚀 SaaS & Product Development
-- 🔗 API Development & Integrations
+We're starting with a collection of small Node.js modules. Each module will have its own repository and release cycle so developers can install and update just the pieces they need.
 
+We plan to publish our first packages under [@sahytrex on npm](https://www.npmjs.com/org/sahytrex). Each package will include a runnable example, supported Node.js versions, and tests you can run locally.
 
-### 🎯 Our Mission
+## Get involved
 
-To transform ideas into impactful technology through innovation, collaboration, and engineering excellence.
-
-### 🤝 Let's Build Something Great
-
-We believe in creating technology that makes a difference.
-
-Innovate. Collaborate. Engineer.
-
-© Sahytrex Technologies
+[Browse our public repositories](https://github.com/orgs/Sahytrex/repositories) to follow development. If you find a bug, open an issue in the relevant repository with a minimal example, what you expected, and what happened instead.
